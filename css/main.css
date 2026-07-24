@@ -27,7 +27,7 @@
   --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 ::selection { background: rgba(200,240,77,0.2); color: var(--white); }
 

@@ -304,13 +304,13 @@
 
 .floating-badge.badge-1 {
   bottom: 4px;
-  left: -12px;
+  left: 0;
   animation-delay: 0s;
 }
 
 .floating-badge.badge-2 {
   top: 4px;
-  right: -12px;
+  right: 0;
   animation-delay: 2.5s;
 }
 

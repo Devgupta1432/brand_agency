@@ -22,6 +22,7 @@ async function loadSections() {
   }
   if (window.lucide) lucide.createIcons();
   if (typeof initApp === 'function') initApp();
+  if (typeof initProjectModal === 'function') initProjectModal();
   if (typeof initChatbot === 'function') initChatbot();
 }
 
