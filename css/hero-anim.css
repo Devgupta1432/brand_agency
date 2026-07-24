@@ -1,0 +1,88 @@
+/* ── Brand Growth Animation ── */
+.brand-growth-anim {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px 10px;
+  margin-bottom: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-growth-anim::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 50% at 80% 20%, rgba(200,240,77,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.growth-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Animated line draw */
+.growth-line {
+  stroke-dasharray: 500;
+  stroke-dashoffset: 500;
+  animation: draw-line 2s ease forwards 0.5s;
+}
+
+@keyframes draw-line {
+  to { stroke-dashoffset: 0; }
+}
+
+/* Bars grow up */
+.growth-bar {
+  transform-origin: bottom;
+  transform-box: fill-box;
+  animation: bar-grow 0.8s ease forwards;
+  opacity: 0;
+}
+
+.growth-bar:nth-child(1) { animation-delay: 0.3s; }
+.growth-bar:nth-child(2) { animation-delay: 0.45s; }
+.growth-bar:nth-child(3) { animation-delay: 0.6s; }
+.growth-bar:nth-child(4) { animation-delay: 0.75s; }
+.growth-bar:nth-child(5) { animation-delay: 0.9s; }
+
+@keyframes bar-grow {
+  from { opacity: 0; transform: scaleY(0); }
+  to   { opacity: 1; transform: scaleY(1); }
+}
+
+/* Pulse ring on end dot */
+.growth-pulse-ring {
+  animation: pulse-ring 2s ease-in-out infinite 2s;
+}
+
+@keyframes pulse-ring {
+  0%, 100% { r: 10; opacity: 0.15; }
+  50%       { r: 16; opacity: 0; }
+}
+
+.growth-dot {
+  animation: dot-pop 0.4s ease forwards;
+  opacity: 0;
+}
+
+.growth-dot:nth-child(1) { animation-delay: 1.2s; }
+.growth-dot:nth-child(2) { animation-delay: 1.5s; }
+
+@keyframes dot-pop {
+  from { opacity: 0; transform: scale(0); transform-box: fill-box; transform-origin: center; }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.growth-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  text-align: right;
+  margin-top: 4px;
+  opacity: 0.7;
+}

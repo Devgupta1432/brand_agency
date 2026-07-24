@@ -1,0 +1,106 @@
+.faq { background: var(--bg-2); }
+
+.faq-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.faq-left { position: sticky; top: 110px; }
+
+.faq-left .section-sub { margin-bottom: 36px; }
+
+/* ── List ── */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faq-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.25s ease;
+}
+
+.faq-item.open {
+  border-color: var(--accent-border);
+  background: var(--bg-2);
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  background: none;
+  border: none;
+  cursor: none;
+  text-align: left;
+  gap: 16px;
+  font-family: var(--font-body);
+}
+
+.faq-q-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.faq-item.open .faq-q-text { color: var(--white); }
+
+.faq-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.faq-item.open .faq-icon {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #080808;
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faq-item.open .faq-answer { max-height: 280px; }
+
+.faq-answer-inner {
+  padding: 0 22px 20px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .faq-inner { grid-template-columns: 1fr; gap: 40px; }
+  .faq-left { position: static; }
+}
+
+@media (max-width: 560px) {
+  .faq-question { padding: 15px 16px; }
+  .faq-answer-inner { padding: 0 16px 16px; padding-top: 14px; }
+  .faq-q-text { font-size: 0.85rem; }
+}
