@@ -27,6 +27,7 @@
   <link rel="stylesheet" href="css/portfolio.css" />
   <link rel="stylesheet" href="css/project-modal.css" />
   <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/contact-modal.css" />
   <link rel="stylesheet" href="css/chatbot.css" />
   <link rel="stylesheet" href="css/who.css" />
   <link rel="stylesheet" href="css/footer.css" />
@@ -47,12 +48,20 @@
 
   <div id="app"></div>
 
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    emailjs.init({ publicKey: 'mYY8Oh1DZ0LHTIUub' });
+  </script>
+
   <!-- JS -->
-  <script src="js/loader.js"></script>
+  <script src="js/email.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/contact-modal.js"></script>
   <script src="js/project-modal.js"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/animations.js"></script>
+  <script src="js/loader.js"></script>
 
 </body>
 </html>

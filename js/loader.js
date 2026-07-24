@@ -4,8 +4,9 @@ const sections = [
   'sections/services.html',
   'sections/process.html',
   'sections/portfolio.html',
-  'sections/contact.html',
   'sections/faq.html',
+  'sections/who.html',
+  'sections/pricing.html',
   'sections/footer.html',
 ];
 
@@ -24,6 +25,7 @@ async function loadSections() {
   if (typeof initApp === 'function') initApp();
   if (typeof initProjectModal === 'function') initProjectModal();
   if (typeof initChatbot === 'function') initChatbot();
+  if (typeof initContactModal === 'function') initContactModal();
 }
 
 loadSections();

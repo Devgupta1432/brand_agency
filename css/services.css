@@ -99,7 +99,21 @@
   opacity: 0.7;
 }
 
-/* ── Pricing Section ── */
+/* ── Pricing Section (standalone page section) ── */
+.pricing-standalone {
+  background: var(--bg);
+}
+
+.pricing-standalone .pricing-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.pricing-standalone .pricing-header .section-label { justify-content: center; }
+.pricing-standalone .pricing-header .section-label::before { display: none; }
+.pricing-standalone .pricing-header .section-sub { margin: 0 auto; }
+
+/* ── Pricing Section (legacy nested in services) ── */
 .pricing-section {
   margin-top: 72px;
   padding-top: 56px;

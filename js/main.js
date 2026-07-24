@@ -128,7 +128,7 @@ function initApp() {
     });
   });
 
-  // ── Contact form ──
+  // ── Contact form (legacy fallback if contact section exists) ──
   const form = document.getElementById('contact-form');
   if (form) {
     form.addEventListener('submit', e => {
