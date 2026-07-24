@@ -17,8 +17,9 @@ function initContactModal() {
         <!-- Info strip -->
         <div class="contact-drawer-info">
           <div class="contact-drawer-info-item"><i data-lucide="mail" width="13" height="13"></i> hello@pixorastudio.in</div>
-          <div class="contact-drawer-info-item"><i data-lucide="clock" width="13" height="13"></i> Reply within 24 hrs</div>
+          <div class="contact-drawer-info-item"><i data-lucide="message-circle" width="13" height="13"></i> WhatsApp available</div>
           <div class="contact-drawer-info-item"><i data-lucide="map-pin" width="13" height="13"></i> India · Worldwide</div>
+          <div class="contact-drawer-info-item"><i data-lucide="clock" width="13" height="13"></i> Mon–Sat, reply in 24 hrs</div>
         </div>
 
         <!-- Form view -->

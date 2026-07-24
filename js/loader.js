@@ -26,6 +26,7 @@ async function loadSections() {
   if (typeof initProjectModal === 'function') initProjectModal();
   if (typeof initChatbot === 'function') initChatbot();
   if (typeof initContactModal === 'function') initContactModal();
+  if (typeof initWhatsApp === 'function') initWhatsApp();
 }
 
 loadSections();

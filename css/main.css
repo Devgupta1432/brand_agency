@@ -235,3 +235,19 @@ img { max-width: 100%; display: block; }
   .container { padding: 0 18px; }
   .btn { padding: 12px 20px; font-size: 0.82rem; }
 }
+
+/* ── Button arrow animation on hover ── */
+.btn i, .btn svg {
+  transition: transform 0.2s ease;
+}
+.btn:hover i, .btn:hover svg {
+  transform: translateX(3px);
+}
+.btn-outline:hover i, .btn-outline:hover svg {
+  transform: translateX(3px);
+}
+
+/* ── Premium section spacing ── */
+@media (min-width: 769px) {
+  .section { padding: 112px 0; }
+}

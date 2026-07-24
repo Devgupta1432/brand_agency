@@ -1,0 +1,45 @@
+.wa-float {
+  position: fixed;
+  bottom: 96px; /* 28px (chatbot bottom) + 56px (chatbot height) + 12px gap */
+  right: 28px;  /* same as chatbot */
+  width: 56px;  /* same as chatbot */
+  height: 56px; /* same as chatbot */
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(37, 211, 102, 0.35);
+  z-index: 7000;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease;
+  text-decoration: none;
+}
+
+.wa-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 40px rgba(37, 211, 102, 0.45);
+}
+
+.wa-tooltip {
+  position: absolute;
+  right: 64px;
+  background: var(--bg-2);
+  border: 1px solid var(--border-light);
+  color: var(--text-soft);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  font-family: var(--font-body);
+}
+
+.wa-float:hover .wa-tooltip { opacity: 1; }
+
+@media (max-width: 400px) {
+  .wa-float { bottom: 88px; right: 16px; } /* matches chatbot mobile: bottom:16px + 56px + 16px gap */
+}
